@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build / logs
+*.log
+dist/
+build/
+.DS_Store
+
